@@ -1,27 +1,51 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Guia Completo de Saúde do Idoso</title>
-    
+
     <!-- Fonts -->
     <link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@800,700,500,400&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
+    <!-- Meta Pixel Code -->
+    <script>
+        !function (f, b, e, v, n, t, s) {
+            if (f.fbq) return; n = f.fbq = function () {
+                n.callMethod ?
+                    n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+            };
+            if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+            n.queue = []; t = b.createElement(e); t.async = !0;
+            t.src = v; s = b.getElementsByTagName(e)[0];
+            s.parentNode.insertBefore(t, s)
+        }(window, document, 'script',
+            'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '2072726847462310');
+        fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+            src="https://www.facebook.com/tr?id=2072726847462310&ev=PageView&noscript=1" /></noscript>
+    <!-- End Meta Pixel Code -->
+
+    <script src="https://cdn.utmify.com.br/scripts/utms/latest.js" data-utmify-prevent-xcod-sck
+        data-utmify-prevent-subids async defer></script>
+
     <style>
         :root {
-            --white:     #FFFFFF;
+            --white: #FFFFFF;
             --off-white: #F7FAF8;
-            --gray-50:   #F0F4F1;
-            --gray-100:  #E4EBE6;
-            --gray-200:  #C8D5CC;
-            --gray-400:  #8FA898;
-            --gray-600:  #4A6152;
-            --gray-800:  #1F2E24;
-            --gray-900:  #111A14;
+            --gray-50: #F0F4F1;
+            --gray-100: #E4EBE6;
+            --gray-200: #C8D5CC;
+            --gray-400: #8FA898;
+            --gray-600: #4A6152;
+            --gray-800: #1F2E24;
+            --gray-900: #111A14;
 
-            --green-50:  #EDFAF3;
+            --green-50: #EDFAF3;
             --green-100: #D4F3E3;
             --green-300: #6EDBA8;
             --green-400: #3CC98A;
@@ -30,9 +54,9 @@
             --green-700: #0F7A49;
             --green-800: #095C35;
 
-            --text-primary:   #111A14;
+            --text-primary: #111A14;
             --text-secondary: #4A6152;
-            --text-muted:     #8FA898;
+            --text-muted: #8FA898;
         }
 
         * {
@@ -41,7 +65,8 @@
             box-sizing: border-box;
         }
 
-        html, body {
+        html,
+        body {
             overflow-x: hidden;
             scroll-behavior: smooth;
         }
@@ -54,7 +79,12 @@
             -webkit-font-smoothing: antialiased;
         }
 
-        h1, h2, h3, h4, h5, h6 {
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
             font-family: 'Cabinet Grotesk', sans-serif;
             color: var(--text-primary);
         }
@@ -62,9 +92,11 @@
         ::-webkit-scrollbar {
             width: 6px;
         }
+
         ::-webkit-scrollbar-track {
             background: var(--off-white);
         }
+
         ::-webkit-scrollbar-thumb {
             background: var(--gray-200);
             border-radius: 3px;
@@ -81,10 +113,21 @@
             padding: 80px 0;
         }
 
-        .bg-white { background-color: var(--white); }
-        .bg-off-white { background-color: var(--off-white); }
-        .bg-gray-50 { background-color: var(--gray-50); }
-        .bg-green-50 { background-color: var(--green-50); }
+        .bg-white {
+            background-color: var(--white);
+        }
+
+        .bg-off-white {
+            background-color: var(--off-white);
+        }
+
+        .bg-gray-50 {
+            background-color: var(--gray-50);
+        }
+
+        .bg-green-50 {
+            background-color: var(--green-50);
+        }
 
         /* Typography */
         .h1-hero {
@@ -93,26 +136,34 @@
             line-height: 1.25;
             margin-bottom: 24px;
         }
+
         @media (min-width: 480px) {
-            .h1-hero { font-size: 38px; }
+            .h1-hero {
+                font-size: 38px;
+            }
         }
+
         .h2-section {
             font-size: 26px;
             font-weight: 700;
             margin-bottom: 32px;
             line-height: 1.2;
         }
+
         .h3-card {
             font-size: 18px;
             font-weight: 700;
         }
+
         .text-body {
             font-size: 15px;
             font-weight: 400;
         }
+
         .text-small {
             font-size: 13px;
         }
+
         .text-muted {
             color: var(--text-muted);
         }
@@ -146,8 +197,11 @@
             font-family: 'Inter', sans-serif;
             text-align: center;
         }
+
         @media (min-width: 480px) {
-            .btn { padding: 16px 28px; }
+            .btn {
+                padding: 16px 28px;
+            }
         }
 
         .btn-primary {
@@ -155,6 +209,7 @@
             color: var(--white);
             box-shadow: 0 4px 12px rgba(29, 184, 116, 0.2);
         }
+
         .btn-primary:hover {
             background-color: var(--green-600);
             transform: translateY(-2px);
@@ -166,6 +221,7 @@
             border: 2px solid var(--green-500);
             color: var(--green-500);
         }
+
         .btn-outline:hover {
             background-color: var(--green-50);
             transform: translateY(-2px);
@@ -189,8 +245,9 @@
             padding: 10px 16px;
             font-size: 16px;
             font-weight: 800;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
         }
+
         .topbar-content {
             display: flex;
             flex-wrap: nowrap;
@@ -202,6 +259,7 @@
             margin: 0 auto;
             color: var(--white);
         }
+
         .timer-badge {
             background-color: #8B0000;
             color: var(--white);
@@ -220,6 +278,7 @@
             text-align: center;
             overflow-x: hidden;
         }
+
         .hero-subtitle {
             font-size: 17px;
             color: var(--text-secondary);
@@ -227,7 +286,7 @@
             line-height: 1.6;
             padding: 0 12px;
         }
-        
+
         .mockup {
             background: linear-gradient(135deg, var(--green-50), var(--green-100));
             border-radius: 24px;
@@ -236,10 +295,13 @@
             position: relative;
             z-index: 1;
         }
+
         @media (min-width: 480px) {
-            .mockup { padding: 48px 32px; }
+            .mockup {
+                padding: 48px 32px;
+            }
         }
-        
+
         .mini-card {
             background: var(--white);
             border-radius: 12px;
@@ -247,7 +309,7 @@
             display: flex;
             align-items: center;
             gap: 16px;
-            box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
             margin-bottom: -16px;
             position: relative;
             text-align: left;
@@ -255,15 +317,33 @@
             width: 100%;
             box-sizing: border-box;
         }
-        .mini-card:nth-child(1) { z-index: 3; transform: translateX(0); }
-        .mini-card:nth-child(2) { z-index: 2; transform: translateX(6px); }
-        .mini-card:nth-child(3) { z-index: 1; transform: translateX(-6px); margin-bottom: 0; }
-        
-        @media (min-width: 480px) {
-            .mini-card:nth-child(2) { transform: translateX(12px); }
-            .mini-card:nth-child(3) { transform: translateX(-12px); }
+
+        .mini-card:nth-child(1) {
+            z-index: 3;
+            transform: translateX(0);
         }
-        
+
+        .mini-card:nth-child(2) {
+            z-index: 2;
+            transform: translateX(6px);
+        }
+
+        .mini-card:nth-child(3) {
+            z-index: 1;
+            transform: translateX(-6px);
+            margin-bottom: 0;
+        }
+
+        @media (min-width: 480px) {
+            .mini-card:nth-child(2) {
+                transform: translateX(12px);
+            }
+
+            .mini-card:nth-child(3) {
+                transform: translateX(-12px);
+            }
+        }
+
         .mini-card-icon {
             width: 36px;
             height: 36px;
@@ -275,10 +355,12 @@
             color: var(--green-500);
             flex-shrink: 0;
         }
+
         .mini-card-content {
             flex: 1;
             min-width: 0;
         }
+
         .mini-card-title {
             font-family: 'Cabinet Grotesk', sans-serif;
             font-weight: 700;
@@ -286,6 +368,7 @@
             color: var(--text-primary);
             white-space: normal;
         }
+
         .mini-card-sub {
             font-size: 12px;
             color: var(--text-muted);
@@ -300,9 +383,11 @@
             gap: 12px;
             margin-bottom: 24px;
         }
+
         .avatars {
             display: flex;
         }
+
         .avatar {
             width: 28px;
             height: 28px;
@@ -317,11 +402,26 @@
             font-weight: 700;
             margin-left: -8px;
         }
-        .avatar:first-child { margin-left: 0; }
-        .avatar:nth-child(1) { background-color: #D4F3E3; }
-        .avatar:nth-child(2) { background-color: #F0F4F1; }
-        .avatar:nth-child(3) { background-color: #E4EBE6; }
-        .avatar:nth-child(4) { background-color: #C8D5CC; }
+
+        .avatar:first-child {
+            margin-left: 0;
+        }
+
+        .avatar:nth-child(1) {
+            background-color: #D4F3E3;
+        }
+
+        .avatar:nth-child(2) {
+            background-color: #F0F4F1;
+        }
+
+        .avatar:nth-child(3) {
+            background-color: #E4EBE6;
+        }
+
+        .avatar:nth-child(4) {
+            background-color: #C8D5CC;
+        }
 
         .trust-badges {
             font-size: 12px;
@@ -332,6 +432,7 @@
             justify-content: center;
             gap: 12px;
         }
+
         .trust-item {
             display: inline-flex;
             align-items: center;
@@ -345,6 +446,7 @@
             flex-direction: column;
             gap: 16px;
         }
+
         .stat-card {
             background: var(--white);
             border: 1px solid var(--gray-100);
@@ -352,12 +454,14 @@
             padding: 24px;
             border-top: 3px solid var(--green-500);
             text-align: center;
-            box-shadow: 0 4px 16px rgba(0,0,0,0.04);
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
             transition: transform 0.2s ease;
         }
+
         .stat-card:hover {
             transform: translateY(-2px);
         }
+
         .stat-text {
             font-family: 'Cabinet Grotesk', sans-serif;
             font-weight: 700;
@@ -371,6 +475,7 @@
         .check-list {
             list-style: none;
         }
+
         .check-item {
             display: flex;
             align-items: flex-start;
@@ -378,9 +483,11 @@
             padding: 16px 0;
             border-bottom: 1px solid var(--gray-100);
         }
+
         .check-item:last-child {
             border-bottom: none;
         }
+
         .check-icon {
             width: 28px;
             height: 28px;
@@ -401,44 +508,51 @@
             gap: 16px;
             margin-bottom: 32px;
         }
+
         @media (min-width: 480px) {
             .features-grid {
                 grid-template-columns: 1fr 1fr;
             }
         }
+
         .feature-card {
             background: var(--white);
             border-radius: 14px;
             padding: 24px 20px;
             border: 1px solid var(--gray-100);
-            box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
             transition: all 0.2s ease;
         }
+
         .feature-card:hover {
             transform: translateY(-2px);
-            box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
         }
+
         .feature-icon {
             color: var(--green-500);
             margin-bottom: 16px;
             width: 28px;
             height: 28px;
         }
-        
+
         /* Impacto */
         .impact-section {
             background-color: var(--green-800);
             color: var(--white);
             text-align: left;
         }
+
         .impact-section h2 {
             color: var(--white);
         }
+
         .impact-section p {
-            color: rgba(255,255,255,0.85);
+            color: rgba(255, 255, 255, 0.85);
             font-size: 16px;
             line-height: 1.6;
         }
+
         .impact-line {
             width: 48px;
             height: 3px;
@@ -454,11 +568,13 @@
             gap: 20px;
             margin-bottom: 32px;
         }
+
         @media (min-width: 480px) {
             .bonus-grid {
                 grid-template-columns: 1fr 1fr;
             }
         }
+
         .bonus-card {
             display: flex;
             flex-direction: column;
@@ -468,14 +584,16 @@
             border: 1px solid var(--gray-100);
             border-radius: 16px;
             padding: 32px 20px;
-            box-shadow: 0 4px 16px rgba(0,0,0,0.04);
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
             position: relative;
             transition: transform 0.2s ease;
         }
+
         .bonus-card:hover {
             transform: translateY(-4px);
-            box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
         }
+
         .bonus-badge {
             position: absolute;
             top: -12px;
@@ -488,6 +606,7 @@
             border-radius: 100px;
             box-shadow: 0 4px 12px rgba(29, 184, 116, 0.3);
         }
+
         .bonus-icon {
             width: 64px;
             height: 64px;
@@ -499,10 +618,12 @@
             color: var(--green-600);
             margin-bottom: 20px;
         }
+
         .bonus-icon svg {
             width: 32px;
             height: 32px;
         }
+
         .bonus-title {
             font-family: 'Cabinet Grotesk', sans-serif;
             font-weight: 800;
@@ -511,11 +632,13 @@
             margin-bottom: 8px;
             line-height: 1.2;
         }
+
         .bonus-desc {
             font-size: 14px;
             color: var(--text-secondary);
             margin-bottom: 12px;
         }
+
         .bonus-price {
             font-size: 13px;
             color: var(--text-muted);
@@ -528,6 +651,7 @@
             position: relative;
             padding-left: 16px;
         }
+
         .steps-container::before {
             content: '';
             position: absolute;
@@ -537,15 +661,18 @@
             width: 2px;
             background-color: var(--green-100);
         }
+
         .step-item {
             display: flex;
             gap: 20px;
             margin-bottom: 32px;
             position: relative;
         }
+
         .step-item:last-child {
             margin-bottom: 0;
         }
+
         .step-number {
             width: 24px;
             height: 24px;
@@ -574,9 +701,11 @@
             padding-right: 20px;
             scrollbar-width: none;
         }
+
         .testimonials-carousel::-webkit-scrollbar {
             display: none;
         }
+
         .testimonial-card {
             min-width: 280px;
             max-width: 320px;
@@ -585,15 +714,22 @@
             border-radius: 16px;
             padding: 24px;
             border: 1px solid var(--gray-100);
-            box-shadow: 0 4px 12px rgba(0,0,0,0.02);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
         }
+
         .stars {
             color: var(--green-500);
             margin-bottom: 12px;
             display: flex;
             gap: 2px;
         }
-        .stars svg { width: 16px; height: 16px; fill: currentColor; }
+
+        .stars svg {
+            width: 16px;
+            height: 16px;
+            fill: currentColor;
+        }
+
         .testimonial-text {
             font-style: italic;
             color: var(--text-secondary);
@@ -601,16 +737,19 @@
             margin-bottom: 16px;
             line-height: 1.6;
         }
+
         .testimonial-divider {
             height: 1px;
             background-color: var(--gray-200);
             margin-bottom: 16px;
         }
+
         .testimonial-author {
             display: flex;
             align-items: center;
             gap: 12px;
         }
+
         .author-avatar {
             width: 36px;
             height: 36px;
@@ -623,11 +762,19 @@
             font-weight: 700;
             font-size: 13px;
         }
+
         .author-info {
             font-size: 13px;
         }
-        .author-name { font-weight: 700; color: var(--text-primary); }
-        .author-city { color: var(--text-muted); }
+
+        .author-name {
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+        .author-city {
+            color: var(--text-muted);
+        }
 
         /* Pricing */
         .pricing-grid {
@@ -636,6 +783,7 @@
             gap: 32px;
             margin-top: 24px;
         }
+
         .price-card {
             background: var(--white);
             border-radius: 20px;
@@ -643,21 +791,28 @@
             position: relative;
             text-align: center;
         }
+
         .price-card-basic {
             border: 1px solid var(--gray-200);
         }
+
         .price-card-pro {
             border: 3px solid var(--green-500);
-            box-shadow: 0 16px 40px rgba(29,184,116,0.15);
+            box-shadow: 0 16px 40px rgba(29, 184, 116, 0.15);
             transform: scale(1.02);
             overflow: hidden;
         }
+
         .price-card-pro::before {
             content: '';
             position: absolute;
-            top: 0; left: 0; right: 0; height: 6px;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 6px;
             background: var(--green-500);
         }
+
         .price-plan-name {
             font-family: 'Cabinet Grotesk', sans-serif;
             font-weight: 800;
@@ -667,10 +822,12 @@
             line-height: 1.1;
             text-align: center;
         }
+
         .price-card-pro .price-plan-name {
             color: var(--green-700);
             font-size: 28px;
         }
+
         .price-badge {
             display: inline-flex;
             align-items: center;
@@ -682,14 +839,17 @@
             margin-bottom: 16px;
             text-transform: uppercase;
         }
+
         .price-badge-basic {
             background-color: var(--gray-100);
             color: var(--text-secondary);
         }
+
         .price-badge-pro {
             background-color: var(--green-500);
             color: var(--white);
         }
+
         .price-sub {
             font-size: 14px;
             font-weight: 500;
@@ -697,13 +857,16 @@
             margin-bottom: 24px;
             text-align: center;
         }
+
         .price-features {
             text-align: left;
         }
+
         .price-features {
             list-style: none;
             margin-bottom: 28px;
         }
+
         .price-feature {
             display: flex;
             align-items: center;
@@ -712,21 +875,30 @@
             margin-bottom: 14px;
             color: var(--text-secondary);
         }
+
         .price-feature.disabled {
             color: var(--text-muted);
         }
+
         .price-feature svg {
             width: 20px;
             height: 20px;
             flex-shrink: 0;
         }
-        .icon-check { color: var(--green-500); }
-        .icon-cross { color: var(--gray-200); }
-        
+
+        .icon-check {
+            color: var(--green-500);
+        }
+
+        .icon-cross {
+            color: var(--gray-200);
+        }
+
         .price-block {
             text-align: center;
             margin-bottom: 28px;
         }
+
         .price-old {
             text-decoration: line-through;
             color: var(--text-muted);
@@ -735,6 +907,7 @@
             font-weight: 500;
             display: block;
         }
+
         .price-new {
             font-family: 'Cabinet Grotesk', sans-serif;
             font-size: 54px;
@@ -744,10 +917,12 @@
             line-height: 1;
             text-align: center;
         }
+
         .price-card-pro .price-new {
             font-size: 64px;
             color: var(--green-600);
         }
+
         .price-save {
             display: inline-block;
             background-color: var(--green-50);
@@ -758,6 +933,7 @@
             font-weight: 700;
             margin-top: 12px;
         }
+
         .payment-icons {
             display: flex;
             justify-content: center;
@@ -771,6 +947,7 @@
         .faq-item {
             border-bottom: 1px solid var(--gray-100);
         }
+
         .faq-question {
             width: 100%;
             text-align: left;
@@ -786,15 +963,18 @@
             cursor: pointer;
             font-family: 'Inter', sans-serif;
         }
+
         .faq-icon {
             transition: transform 0.3s ease;
             color: var(--green-500);
             flex-shrink: 0;
             margin-left: 16px;
         }
+
         .faq-item.active .faq-icon {
             transform: rotate(180deg);
         }
+
         .faq-answer {
             max-height: 0;
             overflow: hidden;
@@ -803,6 +983,7 @@
             color: var(--text-secondary);
             line-height: 1.6;
         }
+
         .faq-item.active .faq-answer {
             padding-bottom: 20px;
             max-height: 300px;
@@ -815,8 +996,9 @@
             border-radius: 20px;
             padding: 40px 24px;
             text-align: center;
-            box-shadow: 0 8px 32px rgba(29,184,116,0.08);
+            box-shadow: 0 8px 32px rgba(29, 184, 116, 0.08);
         }
+
         .guarantee-icon {
             color: var(--green-500);
             margin-bottom: 20px;
@@ -830,20 +1012,24 @@
             color: var(--white);
             text-align: center;
         }
+
         .cta-final h2 {
             color: var(--white);
             margin-bottom: 16px;
         }
+
         .cta-final p {
-            color: rgba(255,255,255,0.85);
+            color: rgba(255, 255, 255, 0.85);
             margin-bottom: 36px;
             font-size: 16px;
         }
+
         .btn-white {
             background-color: var(--white);
             color: var(--green-700);
-            box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
         }
+
         .btn-white:hover {
             background-color: var(--gray-50);
             transform: translateY(-2px);
@@ -857,6 +1043,7 @@
             text-align: center;
             font-size: 13px;
         }
+
         .footer p {
             margin-bottom: 8px;
         }
@@ -874,7 +1061,7 @@
             border: 1px solid var(--gray-100);
             border-left: 4px solid var(--green-500);
             padding: 16px;
-            box-shadow: 0 12px 32px rgba(0,0,0,0.12);
+            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
             display: flex;
             align-items: center;
             gap: 12px;
@@ -883,10 +1070,12 @@
             transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
             z-index: 1000;
         }
+
         .popup-notification.show {
             transform: translateY(0);
             opacity: 1;
         }
+
         .pulse-dot {
             width: 10px;
             height: 10px;
@@ -895,11 +1084,21 @@
             flex-shrink: 0;
             animation: pulse 2s infinite;
         }
+
         @keyframes pulse {
-            0% { box-shadow: 0 0 0 0 rgba(29, 184, 116, 0.7); }
-            70% { box-shadow: 0 0 0 6px rgba(29, 184, 116, 0); }
-            100% { box-shadow: 0 0 0 0 rgba(29, 184, 116, 0); }
+            0% {
+                box-shadow: 0 0 0 0 rgba(29, 184, 116, 0.7);
+            }
+
+            70% {
+                box-shadow: 0 0 0 6px rgba(29, 184, 116, 0);
+            }
+
+            100% {
+                box-shadow: 0 0 0 0 rgba(29, 184, 116, 0);
+            }
         }
+
         .popup-text {
             font-size: 13px;
             color: var(--text-primary);
@@ -912,13 +1111,14 @@
             transform: translateY(20px);
             transition: opacity 0.6s ease, transform 0.6s ease;
         }
+
         .fade-in.visible {
             opacity: 1;
             transform: translateY(0);
         }
-
     </style>
 </head>
+
 <body>
 
     <!-- 1. BARRA TOPO -->
@@ -932,11 +1132,14 @@
     <!-- 2. HERO SECTION -->
     <section class="section hero container fade-in">
         <div class="badge-pill">Material digital · Acesso imediato</div>
-        <h1 class="h1-hero">O relógio não perdoa. Você está realmente preparado para a próxima emergência médica na sua família?</h1>
-        <p class="hero-subtitle">A maioria das pessoas descobre o problema quando a ambulância já está na porta. Pare de contar com a sorte e tenha o controle absoluto da saúde de quem você ama.</p>
-        
+        <h1 class="h1-hero">O relógio não perdoa. Você está realmente preparado para a próxima emergência médica na sua
+            família?</h1>
+        <p class="hero-subtitle">A maioria das pessoas descobre o problema quando a ambulância já está na porta. Pare de
+            contar com a sorte e tenha o controle absoluto da saúde de quem você ama.</p>
+
         <div class="mockup">
-            <img src="assets/mockup-pacote-completo.png" alt="Guia Completo de Saúde do Idoso" style="width: 100%; height: auto; border-radius: 16px; display: block; box-shadow: 0 12px 32px rgba(0,0,0,0.15);">
+            <img src="assets/mockup-pacote-completo.png" alt="Guia Completo de Saúde do Idoso"
+                style="width: 100%; height: auto; border-radius: 16px; display: block; box-shadow: 0 12px 32px rgba(0,0,0,0.15);">
         </div>
 
         <div class="social-proof">
@@ -950,18 +1153,28 @@
         </div>
 
         <a href="#preco" class="btn btn-primary">Quero o Guia por R$37,90</a>
-        
+
         <div class="trust-badges">
             <span class="trust-item">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                </svg>
                 Compra segura
             </span>
             <span class="trust-item">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                </svg>
                 Acesso imediato
             </span>
             <span class="trust-item">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
                 Garantia 7 dias
             </span>
         </div>
@@ -971,15 +1184,18 @@
     <section class="section bg-gray-50 fade-in">
         <div class="container stats-grid">
             <div class="stat-card">
-                <div class="stat-text">80% dos AVCs poderiam ter sido evitados se a família estivesse atenta aos pequenos sinais silenciosos.</div>
+                <div class="stat-text">80% dos AVCs poderiam ter sido evitados se a família estivesse atenta aos
+                    pequenos sinais silenciosos.</div>
                 <div class="text-small text-muted">A prevenção começa em casa</div>
             </div>
             <div class="stat-card">
-                <div class="stat-text">1 em cada 3 idosos sofre quedas em casa, resultando em fraturas, cirurgias e perda definitiva da independência.</div>
+                <div class="stat-text">1 em cada 3 idosos sofre quedas em casa, resultando em fraturas, cirurgias e
+                    perda definitiva da independência.</div>
                 <div class="text-small text-muted">A maioria era 100% prevenível</div>
             </div>
             <div class="stat-card">
-                <div class="stat-text">Milhares morrem por pura confusão na hora de tomar os remédios. Um erro banal que custa uma vida.</div>
+                <div class="stat-text">Milhares morrem por pura confusão na hora de tomar os remédios. Um erro banal que
+                    custa uma vida.</div>
                 <div class="text-small text-muted">Não confie apenas na memória</div>
             </div>
         </div>
@@ -990,37 +1206,57 @@
         <div class="container">
             <div class="line-decorative"></div>
             <h2 class="h2-section">Este guia é a sua resposta se você...</h2>
-            
+
             <ul class="check-list">
                 <li class="check-item">
                     <div class="check-icon">
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="20 6 9 17 4 12"></polyline>
+                        </svg>
                     </div>
-                    <span class="text-body">Deita a cabeça no travesseiro com o coração apertado, temendo receber "aquela" ligação de madrugada.</span>
+                    <span class="text-body">Deita a cabeça no travesseiro com o coração apertado, temendo receber
+                        "aquela" ligação de madrugada.</span>
                 </li>
                 <li class="check-item">
                     <div class="check-icon">
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="20 6 9 17 4 12"></polyline>
+                        </svg>
                     </div>
-                    <span class="text-body">Sente que não tem controle algum sobre os exames, médicos e horários complexos de remédios.</span>
+                    <span class="text-body">Sente que não tem controle algum sobre os exames, médicos e horários
+                        complexos de remédios.</span>
                 </li>
                 <li class="check-item">
                     <div class="check-icon">
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="20 6 9 17 4 12"></polyline>
+                        </svg>
                     </div>
-                    <span class="text-body">Mora longe e a angústia de não saber o real estado de saúde dos seus pais te consome diariamente.</span>
+                    <span class="text-body">Mora longe e a angústia de não saber o real estado de saúde dos seus pais te
+                        consome diariamente.</span>
                 </li>
                 <li class="check-item">
                     <div class="check-icon">
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="20 6 9 17 4 12"></polyline>
+                        </svg>
                     </div>
-                    <span class="text-body">Já passou pelo desespero de uma emergência e prometeu a si mesmo que nunca mais seria pego de surpresa.</span>
+                    <span class="text-body">Já passou pelo desespero de uma emergência e prometeu a si mesmo que nunca
+                        mais seria pego de surpresa.</span>
                 </li>
                 <li class="check-item">
                     <div class="check-icon">
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="20 6 9 17 4 12"></polyline>
+                        </svg>
                     </div>
-                    <span class="text-body">Teme que uma simples queda dentro de casa tire para sempre a autonomia de quem cuidou de você a vida toda.</span>
+                    <span class="text-body">Teme que uma simples queda dentro de casa tire para sempre a autonomia de
+                        quem cuidou de você a vida toda.</span>
                 </li>
             </ul>
         </div>
@@ -1031,37 +1267,77 @@
         <div class="container">
             <div class="badge-pill">Material Completo</div>
             <h2 class="h2-section">O seu arsenal de proteção:</h2>
-            
+
             <div class="features-grid">
                 <div class="feature-card">
-                    <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                    <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                        <line x1="16" y1="2" x2="16" y2="6"></line>
+                        <line x1="8" y1="2" x2="8" y2="6"></line>
+                        <line x1="3" y1="10" x2="21" y2="10"></line>
+                    </svg>
                     <h3 class="h3-card" style="margin-bottom: 8px;">Calendário de Exames</h3>
-                    <p class="text-small">O mapa exato do que investigar por faixa etária (60 a 80+). Não deixe uma doença silenciosa progredir por falta de exames básicos.</p>
+                    <p class="text-small">O mapa exato do que investigar por faixa etária (60 a 80+). Não deixe uma
+                        doença silenciosa progredir por falta de exames básicos.</p>
                 </div>
                 <div class="feature-card">
-                    <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+                    <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <line x1="12" y1="8" x2="12" y2="12"></line>
+                        <line x1="12" y1="16" x2="12.01" y2="16"></line>
+                    </svg>
                     <h3 class="h3-card" style="margin-bottom: 8px;">Controle Blindado de Medicamentos</h3>
-                    <p class="text-small">Evite superdosagens e interações letais. O controle cirúrgico para que nenhum esquecimento se transforme em tragédia.</p>
+                    <p class="text-small">Evite superdosagens e interações letais. O controle cirúrgico para que nenhum
+                        esquecimento se transforme em tragédia.</p>
                 </div>
                 <div class="feature-card">
-                    <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+                    <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path
+                            d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z">
+                        </path>
+                        <line x1="12" y1="9" x2="12" y2="13"></line>
+                        <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                    </svg>
                     <h3 class="h3-card" style="margin-bottom: 8px;">Detector de Sinais de Alerta</h3>
-                    <p class="text-small">Aprenda a identificar os sintomas de AVC e infarto que eles frequentemente tentam esconder para "não dar trabalho".</p>
+                    <p class="text-small">Aprenda a identificar os sintomas de AVC e infarto que eles frequentemente
+                        tentam esconder para "não dar trabalho".</p>
                 </div>
                 <div class="feature-card">
-                    <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path><rect x="8" y="2" width="8" height="4" rx="1" ry="1"></rect><polyline points="9 14 11 16 15 12"></polyline></svg>
+                    <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path>
+                        <rect x="8" y="2" width="8" height="4" rx="1" ry="1"></rect>
+                        <polyline points="9 14 11 16 15 12"></polyline>
+                    </svg>
                     <h3 class="h3-card" style="margin-bottom: 8px;">Checklist de Consultas</h3>
-                    <p class="text-small">Passe a extrair o máximo dos médicos. Saiba exatamente o que perguntar para não voltar para casa com dúvidas agonizantes.</p>
+                    <p class="text-small">Passe a extrair o máximo dos médicos. Saiba exatamente o que perguntar para
+                        não voltar para casa com dúvidas agonizantes.</p>
                 </div>
                 <div class="feature-card">
-                    <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+                    <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                        <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                    </svg>
                     <h3 class="h3-card" style="margin-bottom: 8px;">Protocolo Casa Segura</h3>
-                    <p class="text-small">23 pontos cruciais para identificar armadilhas invisíveis na sua casa antes que elas causem uma queda fatal.</p>
+                    <p class="text-small">23 pontos cruciais para identificar armadilhas invisíveis na sua casa antes
+                        que elas causem uma queda fatal.</p>
                 </div>
                 <div class="feature-card">
-                    <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+                    <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path
+                            d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z">
+                        </path>
+                        <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                        <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                    </svg>
                     <h3 class="h3-card" style="margin-bottom: 8px;">Vacinas 2026</h3>
-                    <p class="text-small">O escudo imunológico atualizado. Calendário completo e focado no fortalecimento contra doenças oportunistas.</p>
+                    <p class="text-small">O escudo imunológico atualizado. Calendário completo e focado no
+                        fortalecimento contra doenças oportunistas.</p>
                 </div>
             </div>
 
@@ -1073,9 +1349,12 @@
     <section class="section impact-section fade-in">
         <div class="container">
             <div class="impact-line"></div>
-            <h2 class="h1-hero" style="font-size: 30px;">Eles dedicaram a vida inteira para proteger você. Agora, o dever é seu.</h2>
-            <p>Não espere pelo susto. Não espere pela corrida desesperada e silenciosa no banco de trás do carro até o hospital. A prevenção é a única forma real de garantir mais anos de vida com dignidade.</p>
-            <p style="margin-top: 16px;">A ignorância não é uma desculpa justificável quando a solução está literalmente a um clique de distância.</p>
+            <h2 class="h1-hero" style="font-size: 30px;">Eles dedicaram a vida inteira para proteger você. Agora, o
+                dever é seu.</h2>
+            <p>Não espere pelo susto. Não espere pela corrida desesperada e silenciosa no banco de trás do carro até o
+                hospital. A prevenção é a única forma real de garantir mais anos de vida com dignidade.</p>
+            <p style="margin-top: 16px;">A ignorância não é uma desculpa justificável quando a solução está literalmente
+                a um clique de distância.</p>
         </div>
     </section>
 
@@ -1085,67 +1364,81 @@
             <div style="text-align: center; margin-bottom: 40px;">
                 <div class="badge-pill">OFERTA IRRECUSÁVEL</div>
                 <h2 class="h2-section" style="margin-bottom: 12px;">6 Bônus de Alto Valor (Sem Custo Hoje)</h2>
-                <p class="text-body text-muted">Se você agir agora, todo este material que custaria R$ 202,00 é seu de graça.</p>
+                <p class="text-body text-muted">Se você agir agora, todo este material que custaria R$ 202,00 é seu de
+                    graça.</p>
             </div>
-            
+
             <div class="bonus-grid">
                 <!-- Bonus 1 -->
                 <div class="bonus-card">
                     <div class="bonus-badge">Presente #1</div>
-                    <img src="assets/bonus-01-organizador-documentos.png" alt="Organizador de Documentos Médicos" style="width: 100%; max-width: 160px; height: auto; margin-bottom: 20px;">
+                    <img src="assets/bonus-01-organizador-documentos.png" alt="Organizador de Documentos Médicos"
+                        style="width: 100%; max-width: 160px; height: auto; margin-bottom: 20px;">
                     <div class="bonus-title">Organizador de Documentos Médicos</div>
-                    <div class="bonus-desc">O sistema definitivo para você nunca mais perder exames caros, receitas importantes ou laudos cruciais. Tudo rastreável em segundos.</div>
+                    <div class="bonus-desc">O sistema definitivo para você nunca mais perder exames caros, receitas
+                        importantes ou laudos cruciais. Tudo rastreável em segundos.</div>
                     <div class="bonus-price">Preço normal: R$ 27,00</div>
                 </div>
-                
+
                 <!-- Bonus 2 -->
                 <div class="bonus-card">
                     <div class="bonus-badge">Presente #2</div>
-                    <img src="assets/bonus-02-direitos-idoso.png" alt="Guia de Direitos Ocultos" style="width: 100%; max-width: 160px; height: auto; margin-bottom: 20px;">
+                    <img src="assets/bonus-02-direitos-idoso.png" alt="Guia de Direitos Ocultos"
+                        style="width: 100%; max-width: 160px; height: auto; margin-bottom: 20px;">
                     <div class="bonus-title">Guia de Direitos Ocultos do Idoso</div>
-                    <div class="bonus-desc">Isenções de impostos, prioridades, remédios gratuitos e brechas no plano de saúde que eles não querem que você saiba.</div>
+                    <div class="bonus-desc">Isenções de impostos, prioridades, remédios gratuitos e brechas no plano de
+                        saúde que eles não querem que você saiba.</div>
                     <div class="bonus-price">Preço normal: R$ 37,00</div>
                 </div>
 
                 <!-- Bonus 3 -->
                 <div class="bonus-card">
                     <div class="bonus-badge">Presente #3</div>
-                    <img src="assets/bonus-03-checklist-quedas.png" alt="Checklist Contra Quedas" style="width: 100%; max-width: 160px; height: auto; margin-bottom: 20px;">
+                    <img src="assets/bonus-03-checklist-quedas.png" alt="Checklist Contra Quedas"
+                        style="width: 100%; max-width: 160px; height: auto; margin-bottom: 20px;">
                     <div class="bonus-title">Checklist Contra Quedas Fatais</div>
-                    <div class="bonus-desc">Uma auditoria completa da casa para neutralizar os tapetes soltos, quinas perigosas e iluminação ruim que causam internações.</div>
+                    <div class="bonus-desc">Uma auditoria completa da casa para neutralizar os tapetes soltos, quinas
+                        perigosas e iluminação ruim que causam internações.</div>
                     <div class="bonus-price">Preço normal: R$ 27,00</div>
                 </div>
 
                 <!-- Bonus 4 -->
                 <div class="bonus-card">
                     <div class="bonus-badge">Presente #4</div>
-                    <img src="assets/bonus-04-comunicacao-medica.png" alt="Manual de Comunicação" style="width: 100%; max-width: 160px; height: auto; margin-bottom: 20px;">
+                    <img src="assets/bonus-04-comunicacao-medica.png" alt="Manual de Comunicação"
+                        style="width: 100%; max-width: 160px; height: auto; margin-bottom: 20px;">
                     <div class="bonus-title">Manual de Comunicação Médica</div>
-                    <div class="bonus-desc">Como encurralar médicos apressados e forçá-los a prestar atenção total. As perguntas exatas que revelam erros de diagnóstico.</div>
+                    <div class="bonus-desc">Como encurralar médicos apressados e forçá-los a prestar atenção total. As
+                        perguntas exatas que revelam erros de diagnóstico.</div>
                     <div class="bonus-price">Preço normal: R$ 37,00</div>
                 </div>
 
                 <!-- Bonus 5 -->
                 <div class="bonus-card">
                     <div class="bonus-badge">Presente #5</div>
-                    <img src="assets/bonus-05-planner-mensal.png" alt="Planner Mensal" style="width: 100%; max-width: 160px; height: auto; margin-bottom: 20px;">
+                    <img src="assets/bonus-05-planner-mensal.png" alt="Planner Mensal"
+                        style="width: 100%; max-width: 160px; height: auto; margin-bottom: 20px;">
                     <div class="bonus-title">Planner Mensal de Cuidado Intenso</div>
-                    <div class="bonus-desc">A ferramenta visual para delegar tarefas entre irmãos e cuidadores, garantindo que não haja furos na rede de proteção diária.</div>
+                    <div class="bonus-desc">A ferramenta visual para delegar tarefas entre irmãos e cuidadores,
+                        garantindo que não haja furos na rede de proteção diária.</div>
                     <div class="bonus-price">Preço normal: R$ 27,00</div>
                 </div>
 
                 <!-- Bonus 6 -->
                 <div class="bonus-card">
                     <div class="bonus-badge">Presente #6</div>
-                    <img src="assets/bonus-06-sintomas-silenciosos.png" alt="Guia de Sintomas Silenciosos" style="width: 100%; max-width: 160px; height: auto; margin-bottom: 20px;">
+                    <img src="assets/bonus-06-sintomas-silenciosos.png" alt="Guia de Sintomas Silenciosos"
+                        style="width: 100%; max-width: 160px; height: auto; margin-bottom: 20px;">
                     <div class="bonus-title">Guia de Sintomas Silenciosos</div>
-                    <div class="bonus-desc">Como diferenciar o "cansaço da idade" de uma insuficiência cardíaca prestes a colapsar. Um conhecimento de valor incalculável.</div>
+                    <div class="bonus-desc">Como diferenciar o "cansaço da idade" de uma insuficiência cardíaca prestes
+                        a colapsar. Um conhecimento de valor incalculável.</div>
                     <div class="bonus-price">Preço normal: R$ 47,00</div>
                 </div>
             </div>
 
             <div style="text-align: center;">
-                <a href="#preco" class="btn btn-primary" style="max-width: 400px; display: inline-flex;">Desbloquear Material + Todos os Bônus</a>
+                <a href="#preco" class="btn btn-primary" style="max-width: 400px; display: inline-flex;">Desbloquear
+                    Material + Todos os Bônus</a>
             </div>
         </div>
     </section>
@@ -1154,7 +1447,7 @@
     <section class="section bg-gray-50 fade-in">
         <div class="container">
             <h2 class="h2-section">Fácil, rápido e imediato. Sem desculpas.</h2>
-            
+
             <div class="steps-container">
                 <div class="step-item">
                     <div class="step-number">1</div>
@@ -1167,7 +1460,8 @@
                     <div class="step-number">2</div>
                     <div>
                         <h3 class="h3-card" style="margin-bottom: 4px;">Receba no seu e-mail em segundos</h3>
-                        <p class="text-body">O acesso é enviado automaticamente de forma digital. Sem espera, sem frete.</p>
+                        <p class="text-body">O acesso é enviado automaticamente de forma digital. Sem espera, sem frete.
+                        </p>
                     </div>
                 </div>
                 <div class="step-item">
@@ -1187,20 +1481,43 @@
             <div style="max-width: 600px; margin: 0 auto; padding: 0 20px;">
                 <h2 class="h2-section">O preço de ignorar é alto demais. Veja quem agiu a tempo:</h2>
             </div>
-            
+
             <div class="testimonials-carousel">
                 <div class="testimonial-card">
                     <div class="stars">
-                        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
-                        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
-                        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
-                        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
-                        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
                     </div>
-                    <p class="testimonial-text">"Se não fosse pela lista de sinais de alerta, meu pai teria morrido em casa. Identifiquei o princípio de infarto, ele não queria ir, mas eu insisti. O médico disse que chegamos a tempo. O Guia literalmente salvou a vida dele."</p>
+                    <p class="testimonial-text">"Se não fosse pela lista de sinais de alerta, meu pai teria morrido em
+                        casa. Identifiquei o princípio de infarto, ele não queria ir, mas eu insisti. O médico disse que
+                        chegamos a tempo. O Guia literalmente salvou a vida dele."</p>
                     <div class="testimonial-divider"></div>
                     <div class="testimonial-author">
-                        <img src="assets/avatar-fernanda.jpg" class="author-avatar" alt="Fernanda M." style="object-fit: cover; border: none;">
+                        <img src="assets/avatar-fernanda.jpg" class="author-avatar" alt="Fernanda M."
+                            style="object-fit: cover; border: none;">
                         <div class="author-info">
                             <div class="author-name">Fernanda M.</div>
                             <div class="author-city">São Paulo</div>
@@ -1209,16 +1526,39 @@
                 </div>
                 <div class="testimonial-card">
                     <div class="stars">
-                        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
-                        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
-                        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
-                        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
-                        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
                     </div>
-                    <p class="testimonial-text">"Minha mãe quase tomou o remédio de pressão duas vezes porque se confundiu. A planilha de controle impediu o que seria uma fatalidade. Não dá pra brincar com a memória nessa idade."</p>
+                    <p class="testimonial-text">"Minha mãe quase tomou o remédio de pressão duas vezes porque se
+                        confundiu. A planilha de controle impediu o que seria uma fatalidade. Não dá pra brincar com a
+                        memória nessa idade."</p>
                     <div class="testimonial-divider"></div>
                     <div class="testimonial-author">
-                        <img src="assets/avatar-carlos.jpg" class="author-avatar" alt="Carlos S." style="object-fit: cover; border: none;">
+                        <img src="assets/avatar-carlos.jpg" class="author-avatar" alt="Carlos S."
+                            style="object-fit: cover; border: none;">
                         <div class="author-info">
                             <div class="author-name">Carlos S.</div>
                             <div class="author-city">Belo Horizonte</div>
@@ -1227,16 +1567,39 @@
                 </div>
                 <div class="testimonial-card">
                     <div class="stars">
-                        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
-                        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
-                        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
-                        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
-                        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
                     </div>
-                    <p class="testimonial-text">"Moro a 800km de distância e vivia em pânico. Hoje sei de tudo o que acontece, exames pendentes e horários. A paz mental que eu ganhei não tem preço. Eu durmo tranquilo agora."</p>
+                    <p class="testimonial-text">"Moro a 800km de distância e vivia em pânico. Hoje sei de tudo o que
+                        acontece, exames pendentes e horários. A paz mental que eu ganhei não tem preço. Eu durmo
+                        tranquilo agora."</p>
                     <div class="testimonial-divider"></div>
                     <div class="testimonial-author">
-                        <img src="assets/avatar-ana-paula.jpg" class="author-avatar" alt="Ana Paula R." style="object-fit: cover; border: none;">
+                        <img src="assets/avatar-ana-paula.jpg" class="author-avatar" alt="Ana Paula R."
+                            style="object-fit: cover; border: none;">
                         <div class="author-info">
                             <div class="author-name">Ana Paula R.</div>
                             <div class="author-city">Curitiba</div>
@@ -1244,7 +1607,7 @@
                     </div>
                 </div>
             </div>
-            
+
             <div style="text-align: center; margin-top: 16px;">
                 <span class="text-small text-muted">Deslize para ver mais →</span>
             </div>
@@ -1254,36 +1617,59 @@
     <!-- 10. PREÇO -->
     <section id="preco" class="section bg-off-white fade-in">
         <div class="container text-center">
-            <span class="timer-badge" style="display:inline-block; margin-bottom: 24px; color: var(--white); font-weight: 600;">Esta condição encerra em <span id="price-timer">03:00:00</span></span>
+            <span class="timer-badge"
+                style="display:inline-block; margin-bottom: 24px; color: var(--white); font-weight: 600;">Esta condição
+                encerra em <span id="price-timer">03:00:00</span></span>
             <h2 class="h2-section" style="font-size: 32px;">A Escolha É Simples.</h2>
-            <p class="text-body text-muted" style="margin-bottom: 40px;">Você prefere pagar um preço simbólico hoje ou enfrentar os custos incalculáveis de uma internação que poderia ter sido evitada?</p>
-            
+            <p class="text-body text-muted" style="margin-bottom: 40px;">Você prefere pagar um preço simbólico hoje ou
+                enfrentar os custos incalculáveis de uma internação que poderia ter sido evitada?</p>
+
             <div class="pricing-grid">
                 <!-- Card Básico -->
                 <div class="price-card price-card-basic">
-                    <img src="assets/mockup-pacote-basico.png" alt="Plano Básico" style="width: 100%; max-width: 140px; height: auto; display: block; margin: 0 auto 16px;">
+                    <img src="assets/mockup-pacote-basico.png" alt="Plano Básico"
+                        style="width: 100%; max-width: 140px; height: auto; display: block; margin: 0 auto 16px;">
                     <h3 class="price-plan-name">Plano Básico</h3>
-                    <div class="price-sub" style="color: var(--text-muted);">Para quem quer assumir riscos e ter apenas o mínimo.</div>
+                    <div class="price-sub" style="color: var(--text-muted);">Para quem quer assumir riscos e ter apenas
+                        o mínimo.</div>
 
                     <ul class="price-features">
                         <li class="price-feature">
-                            <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
                             <span>Calendário de Exames base</span>
                         </li>
                         <li class="price-feature">
-                            <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
                             <span>Controle de Medicamentos simples</span>
                         </li>
                         <li class="price-feature disabled">
-                            <svg class="icon-cross" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                            <svg class="icon-cross" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="18" y1="6" x2="6" y2="18"></line>
+                                <line x1="6" y1="6" x2="18" y2="18"></line>
+                            </svg>
                             <span>Sinais de Alerta</span>
                         </li>
                         <li class="price-feature disabled">
-                            <svg class="icon-cross" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                            <svg class="icon-cross" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="18" y1="6" x2="6" y2="18"></line>
+                                <line x1="6" y1="6" x2="18" y2="18"></line>
+                            </svg>
                             <span>Checklist de Segurança</span>
                         </li>
                         <li class="price-feature disabled">
-                            <svg class="icon-cross" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                            <svg class="icon-cross" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="18" y1="6" x2="6" y2="18"></line>
+                                <line x1="6" y1="6" x2="18" y2="18"></line>
+                            </svg>
                             <span>Bônus Exclusivos Bloqueados</span>
                         </li>
                     </ul>
@@ -1298,38 +1684,64 @@
 
                 <!-- Card Completo -->
                 <div class="price-card price-card-pro">
-                    <img src="assets/mockup-pacote-completo.png" alt="Plano Completo" style="width: 100%; max-width: 200px; height: auto; display: block; margin: 0 auto 16px;">
+                    <img src="assets/mockup-pacote-completo.png" alt="Plano Completo"
+                        style="width: 100%; max-width: 200px; height: auto; display: block; margin: 0 auto 16px;">
                     <h3 class="price-plan-name">Plano Completo</h3>
                     <div class="price-badge price-badge-pro" style="margin-top: 4px;">
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="none">
+                            <path
+                                d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
                         Mais escolhido
                     </div>
-                    <div class="price-sub" style="color: var(--green-700); font-weight: 700;">Para quem não está disposto a brincar com a sorte.</div>
+                    <div class="price-sub" style="color: var(--green-700); font-weight: 700;">Para quem não está
+                        disposto a brincar com a sorte.</div>
 
                     <ul class="price-features">
                         <li class="price-feature">
-                            <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                            <span style="font-weight: 600; color: var(--text-primary);">Acesso Imediato ao Guia Completo</span>
+                            <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                            <span style="font-weight: 600; color: var(--text-primary);">Acesso Imediato ao Guia
+                                Completo</span>
                         </li>
                         <li class="price-feature">
-                            <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
                             <span>Calendário de Exames Premium</span>
                         </li>
                         <li class="price-feature">
-                            <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
                             <span>Sistema Blindado de Medicamentos</span>
                         </li>
                         <li class="price-feature">
-                            <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
                             <span>Detector de Sinais de Alerta</span>
                         </li>
                         <li class="price-feature">
-                            <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
                             <span>Checklist Completo de Segurança Residencial</span>
                         </li>
                         <li class="price-feature">
-                            <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                            <span style="font-weight: 700; color: var(--green-600);">Desbloqueio dos 6 Bônus (Valor R$202 grátis)</span>
+                            <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                            <span style="font-weight: 700; color: var(--green-600);">Desbloqueio dos 6 Bônus (Valor
+                                R$202 grátis)</span>
                         </li>
                     </ul>
 
@@ -1339,11 +1751,17 @@
                         <div class="price-save">Economia brutal de R$ 231,10 apenas hoje</div>
                     </div>
 
-                    <a href="#" class="btn btn-primary" style="font-size: 18px; padding: 20px 24px;">QUERO PROTEGER MINHA FAMÍLIA AGORA</a>
-                    
+                    <a href="#" class="btn btn-primary" style="font-size: 18px; padding: 20px 24px;">QUERO PROTEGER
+                        MINHA FAMÍLIA AGORA</a>
+
                     <div class="payment-icons">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"></rect><line x1="2" y1="10" x2="22" y2="10"></line></svg>
-                        <span style="font-size: 12px; font-weight: 500;">Transação 100% Criptografada · Pix, Cartão ou Boleto</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="5" width="20" height="14" rx="2"></rect>
+                            <line x1="2" y1="10" x2="22" y2="10"></line>
+                        </svg>
+                        <span style="font-size: 12px; font-weight: 500;">Transação 100% Criptografada · Pix, Cartão ou
+                            Boleto</span>
                     </div>
                 </div>
             </div>
@@ -1354,42 +1772,59 @@
     <section class="section bg-white fade-in">
         <div class="container">
             <h2 class="h2-section text-center">Dúvidas Frequentes</h2>
-            
+
             <div class="faq-container">
                 <div class="faq-item">
                     <button class="faq-question">
                         Como e quando recebo o material?
-                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
                     </button>
                     <div class="faq-answer">
-                        <p>O envio é automático e imediato após a confirmação do pagamento. Você receberá um e-mail com todo o material digital para baixar e usar pelo celular, computador ou imprimir se preferir.</p>
+                        <p>O envio é automático e imediato após a confirmação do pagamento. Você receberá um e-mail com
+                            todo o material digital para baixar e usar pelo celular, computador ou imprimir se preferir.
+                        </p>
                     </div>
                 </div>
                 <div class="faq-item">
                     <button class="faq-question">
                         Eu preciso ter conhecimento médico para usar?
-                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
                     </button>
                     <div class="faq-answer">
-                        <p>De forma alguma. Foi criado usando uma linguagem simples, direta e feita para filhos de idosos leigos. É à prova de falhas.</p>
+                        <p>De forma alguma. Foi criado usando uma linguagem simples, direta e feita para filhos de
+                            idosos leigos. É à prova de falhas.</p>
                     </div>
                 </div>
                 <div class="faq-item">
                     <button class="faq-question">
                         Vou ter que pagar mensalidade?
-                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
                     </button>
                     <div class="faq-answer">
-                        <p>Não. É um pagamento único, sem surpresas no cartão. O acesso a todo o conteúdo e aos bônus é vitalício.</p>
+                        <p>Não. É um pagamento único, sem surpresas no cartão. O acesso a todo o conteúdo e aos bônus é
+                            vitalício.</p>
                     </div>
                 </div>
                 <div class="faq-item">
                     <button class="faq-question">
                         E se eu não gostar ou achar que não serve?
-                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
                     </button>
                     <div class="faq-answer">
-                        <p>Você tem 7 dias de Garantia Incondicional. Basta enviar um único e-mail e devolveremos 100% do seu dinheiro, sem ressentimentos ou burocracia. O risco é inteiramente nosso.</p>
+                        <p>Você tem 7 dias de Garantia Incondicional. Basta enviar um único e-mail e devolveremos 100%
+                            do seu dinheiro, sem ressentimentos ou burocracia. O risco é inteiramente nosso.</p>
                     </div>
                 </div>
             </div>
@@ -1400,9 +1835,13 @@
     <section class="section bg-green-50 fade-in">
         <div class="container">
             <div class="guarantee-card">
-                <img src="assets/selo-garantia-7dias.png" alt="Garantia 7 Dias" style="width: 140px; height: 140px; margin-bottom: 20px; object-fit: contain;">
+                <img src="assets/selo-garantia-7dias.png" alt="Garantia 7 Dias"
+                    style="width: 140px; height: 140px; margin-bottom: 20px; object-fit: contain;">
                 <h3 class="h2-section" style="margin-bottom: 16px;">O Peso da Decisão É 100% Nosso.</h3>
-                <p class="text-body" style="margin-bottom: 24px; font-size: 16px;">Garantia Total de 7 Dias. Acesse todo o Guia, use os bônus, imprima as planilhas. Se por qualquer motivo você não achar que este é o melhor investimento que já fez na segurança dos seus pais, devolvemos todo o seu dinheiro. Clicou, pediu, devolveu. Simples assim.</p>
+                <p class="text-body" style="margin-bottom: 24px; font-size: 16px;">Garantia Total de 7 Dias. Acesse todo
+                    o Guia, use os bônus, imprima as planilhas. Se por qualquer motivo você não achar que este é o
+                    melhor investimento que já fez na segurança dos seus pais, devolvemos todo o seu dinheiro. Clicou,
+                    pediu, devolveu. Simples assim.</p>
                 <a href="#preco" class="btn btn-primary" style="max-width: 300px;">Quero Testar Sem Nenhum Risco</a>
             </div>
         </div>
@@ -1411,21 +1850,35 @@
     <!-- 13. CTA FINAL -->
     <section class="section cta-final fade-in">
         <div class="container">
-            <h2 style="font-size: 32px; line-height: 1.2;">O pior arrependimento da vida é dizer: "Eu poderia ter evitado".</h2>
-            <p>Não deixe para amanhã a segurança que quem você ama precisa desesperadamente hoje. Você não terá uma segunda chance contra uma emergência.</p>
-            <a href="#preco" class="btn btn-white" style="font-size: 18px; font-weight: 800; max-width: 400px; display: inline-flex;">TOMAR A DECISÃO CERTA AGORA</a>
-            
+            <h2 style="font-size: 32px; line-height: 1.2;">O pior arrependimento da vida é dizer: "Eu poderia ter
+                evitado".</h2>
+            <p>Não deixe para amanhã a segurança que quem você ama precisa desesperadamente hoje. Você não terá uma
+                segunda chance contra uma emergência.</p>
+            <a href="#preco" class="btn btn-white"
+                style="font-size: 18px; font-weight: 800; max-width: 400px; display: inline-flex;">TOMAR A DECISÃO CERTA
+                AGORA</a>
+
             <div class="trust-badges" style="margin-top: 24px;">
                 <span class="trust-item" style="color: rgba(255,255,255,0.7);">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                        <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                    </svg>
                     Compra segura
                 </span>
                 <span class="trust-item" style="color: rgba(255,255,255,0.7);">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                    </svg>
                     Acesso imediato
                 </span>
                 <span class="trust-item" style="color: rgba(255,255,255,0.7);">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                    </svg>
                     Garantia 7 dias
                 </span>
             </div>
@@ -1436,7 +1889,9 @@
     <footer class="footer">
         <div class="container">
             <p>© 2026 Guia Saúde do Idoso. Todos os direitos reservados.</p>
-            <p style="color: var(--gray-600);">Este material tem caráter estritamente educativo e preventivo. Ele é um suporte na organização e prevenção diária e não substitui de forma alguma o diagnóstico, tratamento ou orientação de um profissional médico especializado.</p>
+            <p style="color: var(--gray-600);">Este material tem caráter estritamente educativo e preventivo. Ele é um
+                suporte na organização e prevenção diária e não substitui de forma alguma o diagnóstico, tratamento ou
+                orientação de um profissional médico especializado.</p>
         </div>
     </footer>
 
@@ -1455,12 +1910,12 @@
             button.addEventListener('click', () => {
                 const item = button.parentElement;
                 const isActive = item.classList.contains('active');
-                
+
                 // Close all
                 document.querySelectorAll('.faq-item').forEach(faq => {
                     faq.classList.remove('active');
                 });
-                
+
                 // Toggle current
                 if (!isActive) {
                     item.classList.add('active');
@@ -1501,8 +1956,8 @@
                 seconds = seconds < 10 ? "0" + seconds : seconds;
 
                 const text = hours + ":" + minutes + ":" + seconds;
-                if(display1) display1.textContent = text;
-                if(display2) display2.textContent = text;
+                if (display1) display1.textContent = text;
+                if (display2) display2.textContent = text;
 
                 if (--timer < 0) {
                     timer = duration;
@@ -1516,18 +1971,18 @@
             const topTimer = document.querySelector('#top-timer');
             const priceTimer = document.querySelector('#price-timer');
             startTimer(threeHours, topTimer, priceTimer);
-            
+
             // Initial animation for hero
             setTimeout(() => {
                 const hero = document.querySelector('.hero');
-                if(hero) hero.classList.add('visible');
+                if (hero) hero.classList.add('visible');
             }, 100);
         };
 
         // Popup Notification
         const popup = document.getElementById('notification-popup');
         const popupText = document.getElementById('popup-text');
-        
+
         const notifications = [
             "<strong>Fernanda M.</strong> assumiu o controle e garantiu a Proteção Total · <em>agora mesmo</em>",
             "<strong>Carlos S.</strong> blindou a segurança da família com o pacote Completo · <em>há 2 minutos</em>",
@@ -1537,14 +1992,14 @@
         ];
 
         function showPopup() {
-            if(!popup || !popupText) return;
+            if (!popup || !popupText) return;
             // Random notification
             const randomNotif = notifications[Math.floor(Math.random() * notifications.length)];
             popupText.innerHTML = randomNotif;
-            
+
             // Show
             popup.classList.add('show');
-            
+
             // Hide after 5 seconds
             setTimeout(() => {
                 popup.classList.remove('show');
@@ -1562,4 +2017,5 @@
 
     </script>
 </body>
+
 </html>
